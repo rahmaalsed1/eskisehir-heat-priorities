@@ -1,0 +1,7 @@
+{
+ "n_cells": 1149,
+ "k_top": 115,
+ "robust_all_methods_scenarios": 32,
+ "topsis_consensus": 82,
+ "topsis_consensus_retained": 32
+}

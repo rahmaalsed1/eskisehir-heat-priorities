@@ -1,0 +1,74 @@
+{
+ "scenes_per_year": {
+  "2020": 24,
+  "2021": 24,
+  "2022": 42,
+  "2023": 48,
+  "2024": 48,
+  "2025": 44,
+  "2026": 48
+ },
+ "check_2026_LST_r": 0.9997931762082752,
+ "check_2026_LST_maxabs": 0.3071565422633711,
+ "check_2026_VD_r": 0.9999999999227204,
+ "interannual_spearman_min": 0.9019230490830766,
+ "interannual_spearman_mean": 0.9348318128643603,
+ "kendall_W_years": 0.9441415538837374,
+ "cells_top_all_years": 65,
+ "cells_top_ge5_years": 95,
+ "robust34_persistent_ge5": 32,
+ "jaccard_2026_vs_each": {
+  "2020": 0.6428571428571429,
+  "2021": 0.5862068965517241,
+  "2022": 0.7037037037037037,
+  "2023": 0.7164179104477612,
+  "2024": 0.6911764705882353,
+  "2025": 0.6666666666666666,
+  "2026": 1.0
+ },
+ "LST_mean_by_year": {
+  "2020": 40.85,
+  "2021": 40.87,
+  "2022": 41.3,
+  "2023": 42.7,
+  "2024": 44.2,
+  "2025": 43.55,
+  "2026": 41.88
+ },
+ "total_pop_ghsl": 878318.1291288733,
+ "corr": {
+  "LST~pop_density": 0.18714731482324537,
+  "LST~share65": 0.03483404484564606,
+  "Vegetation_Deficit~pop_density": 0.43323550190175664,
+  "pop_density~share65": -0.002907915230204598
+ },
+ "share65_sd_cells_pop_gt50": 1.6793634451728885e-10,
+ "share65_mean": 0.08823518781256769,
+ "criteria_used": [
+  "LST",
+  "Vegetation_Deficit",
+  "pop_density"
+ ],
+ "consensus_4crit": 110,
+ "overlap_4crit_consensus_with_2crit_robust34": 17,
+ "jaccard_equal4_vs_equal2": 0.21052631578947367,
+ "mc4_p_ge_0_9": 77,
+ "mc4_p_ge_0_5": 115,
+ "effective_share_equal_weights_vector_norm": {
+  "LST": 0.047,
+  "Vegetation_Deficit": 0.158,
+  "pop_density": 0.795
+ },
+ "jaccard_4crit_vector_vs_minmax": {
+  "Equal": 0.6546762589928058,
+  "Hazard-led": 0.32947976878612717,
+  "Vegetation-led": 0.564625850340136,
+  "Exposure-led": 0.8548387096774194
+ },
+ "consensus_4crit_minmax": 63,
+ "consensus_4crit_both_norms": 56,
+ "gi4_hot95": 207,
+ "landsat_vs_modis_day_r": NaN,
+ "landsat_vs_modis_night_r": 0.279499464796924,
+ "top_vs_rest_night_diff": 0.9216942107386519
+}

@@ -1,0 +1,8 @@
+{
+  "title": "Weight-robust heat-intervention priorities for Eskişehir, Türkiye: data and code",
+  "upload_type": "software",
+  "creators": [{"name": "Mohamed, Rahma", "affiliation": "Eskişehir Technical University", "orcid": "0009-0006-4654-1891"}],
+  "description": "Earth Engine scripts, Python analysis pipeline, result tables, figures and QGIS project for the manuscript 'Weight-robust spatial prioritisation of urban heat-resilience interventions in a semi-arid city: Evidence from Eskişehir, Türkiye'.",
+  "license": "MIT",
+  "keywords": ["land surface temperature", "TOPSIS", "multi-criteria decision analysis", "Monte Carlo", "urban heat", "Eskişehir"]
+}

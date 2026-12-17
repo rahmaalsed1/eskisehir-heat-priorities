@@ -1,0 +1,112 @@
+{
+ "pop_total_raw": 878318.1291288733,
+ "pop_total_res": 764498.5167663231,
+ "n_nres_gt05": 95,
+ "pop_raw_in_nres_cells": 126946.23248394392,
+ "pop_res_in_nres_cells": 35532.48907123901,
+ "vector_vs_minmax_jaccard_equal": 0.46496815286624205,
+ "eff_share_minmax": {
+  "LST": 0.258,
+  "VD": 0.298,
+  "log_pop_res": 0.444
+ },
+ "eff_share_vector": {
+  "LST": 0.081,
+  "VD": 0.273,
+  "log_pop_res": 0.646
+ },
+ "jaccard_scen_vs_equal": {
+  "Equal": 1.0,
+  "Hazard-led": 0.377,
+  "Vegetation-led": 0.742,
+  "Exposure-led": 0.554
+ },
+ "jaccard_risk_vs_hazard_equal": 0.44654088050314467,
+ "models": {
+  "res": {
+   "p09": 10,
+   "p05": 77,
+   "consensus": 43,
+   "p09_in_osb": 0,
+   "pop_in_p09": 50489.46373779583,
+   "hazard34_overlap": 7,
+   "method32_overlap": 6
+  },
+  "strict": {
+   "p09": 14,
+   "p05": 73,
+   "consensus": 46,
+   "p09_in_osb": 0,
+   "pop_in_p09": 66432.72875369852,
+   "hazard34_overlap": 8,
+   "method32_overlap": 7
+  },
+  "raw": {
+   "p09": 27,
+   "p05": 89,
+   "consensus": 60,
+   "p09_in_osb": 16,
+   "pop_in_p09": 99890.3254956752,
+   "hazard34_overlap": 24,
+   "method32_overlap": 23
+  }
+ },
+ "risk_p09_LST_mean": 44.282732772827146,
+ "risk_p09_VD_mean": 0.5265029728412628,
+ "risk_p09_popres_median": 19817.954440761307,
+ "risk_p09_bf_median": 1.0,
+ "risk_p09_nres_max": 0.2389570897623606,
+ "risk_p09_years_top_ge5": 10,
+ "risk_p09_night_minus_rest": 1.8570610362680515,
+ "popres_median_all": 462.5154888629913,
+ "risk_gi_hot95": 255,
+ "risk_p09_in_hot95": 10,
+ "risk_clusters": [
+  {
+   "n": 4,
+   "lat": 39.756,
+   "lon": 30.559,
+   "pop": 23245,
+   "LST": 44.2
+  },
+  {
+   "n": 3,
+   "lat": 39.783,
+   "lon": 30.519,
+   "pop": 14513,
+   "LST": 44.6
+  },
+  {
+   "n": 2,
+   "lat": 39.735,
+   "lon": 30.625,
+   "pop": 8750,
+   "LST": 44.1
+  },
+  {
+   "n": 1,
+   "lat": 39.741,
+   "lon": 30.616,
+   "pop": 3981,
+   "LST": 43.9
+  }
+ ],
+ "typology_counts": {
+  "Other": 1112,
+  "Hazard priority only": 27,
+  "Hazard and risk priority": 7,
+  "Risk priority only": 3
+ },
+ "typology_pop": {
+  "Other": 697652,
+  "Hazard priority only": 16357,
+  "Hazard and risk priority": 36314,
+  "Risk priority only": 14176
+ },
+ "typology_nres_median": {
+  "Other": 0.0,
+  "Hazard priority only": 0.73,
+  "Hazard and risk priority": 0.0,
+  "Risk priority only": 0.0
+ }
+}

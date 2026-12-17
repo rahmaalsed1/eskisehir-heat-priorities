@@ -1,0 +1,80 @@
+{
+ "method_robust32_all7years": 27,
+ "method_robust32_ge5years": 30,
+ "p09_34_all7": 29,
+ "consensus82_ge5": 90,
+ "LST_sd_across_years_mean_cell": 1.6415690088608201,
+ "robust_minus_rest_LST_by_year": {
+  "2020": 2.89,
+  "2021": 2.04,
+  "2022": 3.48,
+  "2023": 3.26,
+  "2024": 3.1,
+  "2025": 2.0,
+  "2026": 3.14
+ },
+ "risk_consensus": 60,
+ "risk_p09": 27,
+ "risk_p05": 89,
+ "hazard34_and_risk_p09": 24,
+ "method_robust32_and_risk_p09": 23,
+ "pop_in_hazard34": 92928.96007043868,
+ "pop_in_risk_p09": 99890.3254956752,
+ "popdens_median_hazard34": 10595.185221672058,
+ "popdens_median_risk": 12784.145042419434,
+ "popdens_median_all": 500.7560602426529,
+ "LST_mean_risk_p09": 44.61791257505064,
+ "VD_mean_risk_p09": 0.5445485843552483,
+ "bf_median_risk_p09": 0.9908000230789183,
+ "effective_share_minmax_logpop": {
+  "LST": 0.256,
+  "Vegetation_Deficit": 0.295,
+  "log_pop": 0.449
+ },
+ "high_high_cells": 213,
+ "high_high_pop": 548652.1496910006,
+ "high_hazard_low_exposure": 76,
+ "risk_gi_hot95": 248,
+ "risk_p09_in_hot95": 27,
+ "risk_clusters_sizes": [
+  13,
+  5,
+  4,
+  3,
+  2
+ ],
+ "risk_cluster_centroids": [
+  [
+   39.748,
+   30.651,
+   13
+  ],
+  [
+   39.739,
+   30.621,
+   5
+  ],
+  [
+   39.756,
+   30.559,
+   4
+  ],
+  [
+   39.783,
+   30.519,
+   3
+  ]
+ ],
+ "modis_n": 995,
+ "landsat_vs_modis_day_r": 0.6251670696570623,
+ "landsat_vs_modis_night_r": 0.2901164625152908,
+ "landsat_vs_modis_night_rho": 0.3079469909962724,
+ "night_robust_mean": 13.60769983029894,
+ "night_rest_mean": 12.671031526148928,
+ "night_n_robust": 28,
+ "night_MWU_p": 3.560768267846638e-06,
+ "night_p09_mean_minus_rest": 0.9334122184177964,
+ "night_p09_MWU_p": 1.5935864433057773e-06,
+ "night_vs_builtfrac_rho": 0.3288898391933917,
+ "night_vs_VD_rho": 0.3504873634358816
+}
