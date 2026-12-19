@@ -5,7 +5,7 @@
 Data, code and figures for the manuscript
 
 > Mohamed, R. (2026). *Weight-robust spatial prioritisation of urban heat-resilience interventions in a
-> semi-arid city: Evidence from Eskişehir, Türkiye.* Manuscript submitted to *Urban Climate*.
+> semi-arid city: Evidence from Eskişehir, Türkiye.* Manuscript submitted to *Sustainable Cities and Society*.
 
 The study ranks 1,149 urban cells (500 m grid) of the Tepebaşı and Odunpazarı districts by summer land
 surface temperature and vegetation deficit with TOPSIS, and tests how robust the priorities are to
