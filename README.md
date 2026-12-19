@@ -1,5 +1,7 @@
 # Weight-robust heat-intervention priorities for Eskişehir, Türkiye
 
+[![DOI](https://zenodo.org/badge/github/1503141998.svg)](https://doi.org/10.5281/zenodo.25415732)
+
 Data, code and figures for the manuscript
 
 > Mohamed, R. (2026). *Weight-robust spatial prioritisation of urban heat-resilience interventions in a
@@ -115,7 +117,11 @@ See `docs/RESULTS_SUMMARY.md` for the main numbers.
 
 ## How to cite
 
-Please cite the article (details will be added on publication) and this repository; see `CITATION.cff`.
+Please cite the article (details will be added on publication) and this repository:
+
+> Mohamed, R. (2026). *Weight-robust heat-intervention priorities for Eskişehir, Türkiye: Data and code* (Version 1.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.25415733
+
+The DOI 10.5281/zenodo.25415732 always points to the latest version. See also `CITATION.cff`.
 
 ## Contact
 
